@@ -1,0 +1,80 @@
+{
+  "raw_rows": 35311,
+  "clean_rows": 30822,
+  "train": 18492,
+  "validation": 6165,
+  "test": 6165,
+  "best": "SVM characters",
+  "validation_results": [
+    {
+      "model": "NB words",
+      "accuracy": 0.9503649635036496,
+      "macro_f1": 0.9506182457669107
+    },
+    {
+      "model": "SVM words",
+      "accuracy": 0.959448499594485,
+      "macro_f1": 0.9604541696481945
+    },
+    {
+      "model": "SVM characters",
+      "accuracy": 0.9873479318734794,
+      "macro_f1": 0.9871883105375078
+    },
+    {
+      "model": "SVM combined",
+      "accuracy": 0.9847526358475264,
+      "macro_f1": 0.9847183536328601
+    },
+    {
+      "model": "SVM numeric",
+      "accuracy": 0.3695052716950527,
+      "macro_f1": 0.26090767271463106
+    },
+    {
+      "model": "SVM characters + numeric",
+      "accuracy": 0.9866991078669911,
+      "macro_f1": 0.9866303082128439
+    }
+  ],
+  "test_accuracy": 0.9899432278994322,
+  "test_macro_f1": 0.9900393858319454,
+  "examples": [
+    {
+      "title": "iphone 7 32gb gold,4,3,Apple iPhone 7 32GB",
+      "expected": "Mobile Phones",
+      "predicted": "Mobile Phones",
+      "in_dataset": false
+    },
+    {
+      "title": "olympus e m10 mark iii geh use silber",
+      "expected": "Digital Cameras",
+      "predicted": "Digital Cameras",
+      "in_dataset": true
+    },
+    {
+      "title": "kenwood k20mss15 solo",
+      "expected": "Microwaves",
+      "predicted": "Microwaves",
+      "in_dataset": false
+    },
+    {
+      "title": "bosch wap28390gb 8kg 1400 spin",
+      "expected": "Washing Machines",
+      "predicted": "Washing Machines",
+      "in_dataset": true
+    },
+    {
+      "title": "bosch serie 4 kgv39vl31g",
+      "expected": "Fridge Freezers",
+      "predicted": "Fridge Freezers",
+      "in_dataset": false
+    },
+    {
+      "title": "smeg sbs8004po",
+      "expected": "Fridge Freezers",
+      "predicted": "Fridge Freezers",
+      "in_dataset": false
+    }
+  ]
+}
